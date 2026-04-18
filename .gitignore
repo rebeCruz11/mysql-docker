@@ -1,0 +1,12 @@
+# Variables sensibles
+.env
+**/.env
+
+# Datos persistidos locales de MySQL
+mysql_data/
+**/mysql_data/
+
+# Archivos temporales del sistema/editor
+.DS_Store
+Thumbs.db
+.vscode/
